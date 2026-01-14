@@ -196,8 +196,8 @@ requests==2.31.0
 ## 🤝 Author
 
 **[Your Name]**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/anxmeshhh/)
+- Email: guptaanimesh020@gmail.com
 - Built for: Bajarangs & Prime Trade AI Internship
 
 ---
